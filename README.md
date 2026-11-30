@@ -50,8 +50,6 @@ Computer Science & Engineering undergraduate specializing in **Artificial Intell
 | **E-Commerce Order Fulfillment Engine** | Algorithms & Systems | `C` `Data Structures` `CSV` `CLI` | High-efficiency terminal-based fulfillment engine built in pure C comparing core scheduling & routing algorithms against baseline heuristics. |
 | **Healthcare-Finance Readmission Analytics** | Applied AI | `Python` `KNN` `Pandas` `Scikit-Learn` | Predictive modeling pipeline on the UCI 130-US Hospitals Diabetes dataset (101,766 records, 47 features) bridging clinical risk and financial impact. |
 
-> *Tip: Pin these 4–6 repositories on your GitHub profile so recruiters see live code alongside this overview.*
-
 ---
 
 ### ◈ Technical Arsenal
@@ -93,15 +91,6 @@ Computer Science & Engineering undergraduate specializing in **Artificial Intell
 
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=rakshiii21&hide_border=true&background=0D1117&ring=D4AF37&fire=B91C1C&currStreakLabel=D4AF37&sideLabels=E5E7EB&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=9CA3AF" alt="GitHub Streak" />
-</p>
-
-<!-- Contribution Snake Animation (Auto-updated via .github/workflows/snake.yml) -->
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rakshiii21/rakshiii21/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/rakshiii21/rakshiii21/output/github-contribution-grid-snake.svg" />
-    <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/rakshiii21/rakshiii21/output/github-contribution-grid-snake-dark.svg" width="100%" />
-  </picture>
 </p>
 
 ---
