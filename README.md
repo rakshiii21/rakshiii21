@@ -32,7 +32,7 @@ I’m a Computer Science undergraduate focused on **AI/ML, algorithms, and embed
 
 ### Tech Stack
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,c,html, numpy,pandas,sklearn,opencv,git,vscode,arduino" alt="Python, C, HTML, NumPy, Pandas, Scikit-learn, OpenCV, Git, VS Code and Arduino" />
+  <img src="https://skillicons.dev/icons?i=python,c,html,numpy,pandas,sklearn,opencv,git,vscode,arduino" alt="Python, C, HTML, NumPy, Pandas, Scikit-learn, OpenCV, Git, VS Code and Arduino" />
 </p>
 
 ### GitHub
